@@ -10,17 +10,20 @@
     <title>BreachPoint — Breakwater</title>
     <meta
       name="description"
-      content="Lead a three-person counterterrorism team through two industrial sites. A first-person tactical shooter built in Three.js."
+      content="Lead a three-person counterterrorism team across a shipping terminal, lock and alpine cable station. A first-person tactical shooter built in Three.js."
     />
     <link rel="icon" href="./brand/favicon.svg" />
     <link rel="apple-touch-icon" href="./brand/favicon.png" />
     <link rel="preload" href="./art/breakwater.webp" as="image" />
-    <script type="module" crossorigin src="./assets/index-CL7NNNzQ.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-D-IeNLfm.css">
+    <script type="module" crossorigin src="./assets/index-DQpF5oVK.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CI5e3gsh.css">
   </head>
   <body data-view="home">
     <div id="cover">
-      <div class="art"></div>
+      <div class="parallax"><div class="art"></div></div>
+      <div class="grain"></div>
+      <div class="rainfall"></div>
+      <div class="lens"></div>
       <div id="embers"></div>
     </div>
     <div id="hangar"></div>
@@ -42,12 +45,17 @@
       </div>
     </header>
     <main id="home">
-      <div class="operation"><i></i>OPERATION &nbsp; / &nbsp; 01</div>
+      <div class="operation"><i></i>OPERATION <b>/</b> <span id="operation"></span></div>
       <h1><img src="./brand/wordmark.svg" alt="BreachPoint" /></h1>
-      <button class="location" data-action="maps">
-        <span data-icon="pin"></span>BREAKWATER &nbsp; / &nbsp; <span id="site"></span
-        ><span data-icon="next"></span>
-      </button>
+      <div class="route">
+        <div class="plate" aria-hidden="true"></div>
+        <button class="location" data-action="maps">
+          <span data-icon="pin"></span
+          ><span class="siteName"><small data-text="SITE|地点"></small><b id="site"></b></span
+          ><span data-icon="next"></span>
+        </button>
+        <button id="weather" data-action="weather"><span id="conditions"></span></button>
+      </div>
       <button id="mission" data-action="missions">
         <span data-icon="diamond"></span
         ><span><small data-text="MISSION|行动模式"></small><strong id="missionName"></strong></span
@@ -66,7 +74,7 @@
     <footer>
       <button data-action="help">
         <span data-icon="keyboard"></span><span data-text="CONTROLS|操作指南"></span></button
-      ><button data-action="lang" id="lang"></button><small>BP &nbsp;/&nbsp; 0.2</small>
+      ><button data-action="lang" id="lang"></button><small>BP &nbsp;/&nbsp; 0.3</small>
     </footer>
     <section id="hud">
       <canvas id="ui"></canvas>
