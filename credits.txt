@@ -1,4 +1,6 @@
-BREACHPOINT    /    Breakwater 01
+BREACHPOINT    /    Silent Trace 04
+PeerJS 1.5.5 and its dependencies — see network-licenses.txt.
+Online rooms use PeerJS Cloud for signaling. Players connect to the host via WebRTC.
 Three.js and addons (MIT) — https://threejs.org/ — see three-license.txt
 Barlow Condensed and IBM Plex Mono (SIL OFL), distributed through Fontsource.
 License files in fonts/.
