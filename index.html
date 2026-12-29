@@ -10,13 +10,13 @@
     <title>BreachPoint — Breakwater</title>
     <meta
       name="description"
-      content="Lead a three-person counterterrorism team through Dock 07. A first-person tactical shooter built in Three.js."
+      content="Lead a three-person counterterrorism team through two industrial sites. A first-person tactical shooter built in Three.js."
     />
     <link rel="icon" href="./brand/favicon.svg" />
     <link rel="apple-touch-icon" href="./brand/favicon.png" />
     <link rel="preload" href="./art/breakwater.webp" as="image" />
-    <script type="module" crossorigin src="./assets/index-m1HweSQr.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-B7sB79L1.css">
+    <script type="module" crossorigin src="./assets/index-CL7NNNzQ.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-D-IeNLfm.css">
   </head>
   <body data-view="home">
     <div id="cover">
@@ -24,6 +24,7 @@
       <div id="embers"></div>
     </div>
     <div id="hangar"></div>
+    <div class="plot" aria-hidden="true"></div>
     <canvas id="world" tabindex="-1" aria-label="3D game"></canvas>
     <header>
       <button id="logo" data-page="home" aria-label="BreachPoint">
@@ -43,7 +44,10 @@
     <main id="home">
       <div class="operation"><i></i>OPERATION &nbsp; / &nbsp; 01</div>
       <h1><img src="./brand/wordmark.svg" alt="BreachPoint" /></h1>
-      <div class="location"><span data-icon="pin"></span>BREAKWATER &nbsp; / &nbsp; DOCK 07</div>
+      <button class="location" data-action="maps">
+        <span data-icon="pin"></span>BREAKWATER &nbsp; / &nbsp; <span id="site"></span
+        ><span data-icon="next"></span>
+      </button>
       <button id="mission" data-action="missions">
         <span data-icon="diamond"></span
         ><span><small data-text="MISSION|行动模式"></small><strong id="missionName"></strong></span
@@ -62,19 +66,20 @@
     <footer>
       <button data-action="help">
         <span data-icon="keyboard"></span><span data-text="CONTROLS|操作指南"></span></button
-      ><button data-action="lang" id="lang"></button><small>BP &nbsp;/&nbsp; 0.1</small>
+      ><button data-action="lang" id="lang"></button><small>BP &nbsp;/&nbsp; 0.2</small>
     </footer>
     <section id="hud">
       <canvas id="ui"></canvas>
       <div class="feed"></div>
       <div class="kit">
-        <span data-icon="pulse"></span><span data-icon="frag"></span><span data-icon="shield"></span>
+        <span data-icon="pulse"></span><span data-icon="frag"></span><span data-icon="smoke"></span
+        ><span data-icon="decoy"></span><span data-icon="shield"></span>
       </div>
       <div id="touch"></div>
     </section>
     <section id="layer" hidden><div id="dialog" role="dialog" aria-modal="true"></div></section>
     <div id="loading" hidden>
-      <img src="./brand/bp.svg" alt="" /><span data-text="PREPARING DOCK 07|正在载入七号码头"></span><i></i>
+      <img src="./brand/bp.svg" alt="" /><span data-text="PREPARING MISSION|正在载入场景"></span><i></i>
     </div>
     <div id="notice" role="status"></div>
   </body>
