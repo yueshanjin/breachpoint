@@ -1,0 +1,13 @@
+BREACHPOINT    /    Breakwater 01
+Three.js and addons (MIT) — https://threejs.org/ — see three-license.txt
+Barlow Condensed and IBM Plex Mono (SIL OFL), distributed through Fontsource.
+License files in fonts/.
+
+Material sources from Poly Haven, CC0 — https://polyhaven.com/license
+https://polyhaven.com/a/concrete_wall_004
+https://polyhaven.com/a/asphalt_02
+https://polyhaven.com/a/rusty_metal_02
+https://polyhaven.com/a/kloppenheim_06
+
+Original BP vector mark and lettering, port layout, game models and procedural effects.
+The title illustration and storm panorama were generated with OpenAI image generation.

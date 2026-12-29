@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#0b1115">
+<title>BreachPoint — Breakwater</title>
+<meta name="description" content="Lead a three-person counterterrorism team through Dock 07. A first-person tactical shooter built in Three.js.">
+<link rel="icon" href="./brand/favicon.svg">
+<link rel="apple-touch-icon" href="./brand/favicon.png">
+<link rel="preload" href="./art/breakwater.webp" as="image">
+  <script type="module" crossorigin src="./assets/index-Bo9aReYS.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-dqUPADWA.css">
+</head>
+<body data-view="home">
+<div id="cover"><div class="art"></div><div id="embers"></div></div>
+<div id="hangar"></div>
+<canvas id="world" tabindex="-1" aria-label="3D game"></canvas>
+<header>
+ <button id="logo" data-page="home" aria-label="BreachPoint"><img src="./brand/bp.svg" alt="BP"></button>
+ <nav><button data-page="home" data-text="PLAY|行动"></button><button data-page="armory" data-text="ARMORY|军械库"></button><button data-page="records" data-text="RECORDS|战绩"></button></nav>
+ <div class="tools">
+ <button data-action="sound" data-icon="volume" aria-label="Sound"></button><button data-action="fullscreen" data-icon="fullscreen" aria-label="Fullscreen"></button><button data-action="settings" data-icon="settings" aria-label="Settings / 设置"></button>
+ </div>
+</header>
+<main id="home">
+ <div class="operation"><i></i>OPERATION &nbsp; / &nbsp; 01</div>
+ <h1><img src="./brand/wordmark.svg" alt="BreachPoint"></h1>
+ <div class="location"><span data-icon="pin"></span>BREAKWATER &nbsp; / &nbsp; DOCK 07</div>
+ <button id="mission" data-action="missions"><span data-icon="diamond"></span><span><small data-text="MISSION|行动模式"></small><strong id="missionName"></strong></span><span data-icon="next"></span></button>
+ <button id="deploy" class="primary" data-action="deploy"><span data-text="DEPLOY|开始行动"></span><span data-icon="go"></span></button>
+</main>
+<section id="armory">
+ <div class="weapons" id="weapons"></div>
+ <div id="stats"></div>
+ <small class="drag" data-text="↔  DRAG TO ROTATE|↔  拖动查看模型"></small>
+</section>
+<section id="records" class="pane"></section>
+<footer><button data-action="help"><span data-icon="keyboard"></span><span data-text="CONTROLS|操作指南"></span></button><button data-action="lang" id="lang"></button><small>BP &nbsp;/&nbsp; 0.1</small></footer>
+<section id="hud">
+ <canvas id="ui"></canvas>
+ <div class="feed"></div>
+ <div class="kit"><span data-icon="pulse"></span><span data-icon="frag"></span><span data-icon="shield"></span></div>
+ <div id="touch"></div>
+</section>
+<section id="layer" hidden><div id="dialog" role="dialog" aria-modal="true"></div></section>
+<div id="loading" hidden><img src="./brand/bp.svg" alt=""><span data-text="PREPARING DOCK 07|正在载入七号码头"></span><i></i></div>
+<div id="notice" role="status"></div>
+</body>
+</html>
