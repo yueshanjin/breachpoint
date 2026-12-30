@@ -7,7 +7,7 @@
       content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"
     />
     <meta name="theme-color" content="#0b1115" />
-    <title>BreachPoint — Tidal Key</title>
+    <title>BreachPoint — Site Recon</title>
     <meta
       name="description"
       content="BreachPoint. A tactical Three.js shooter with 5v5 squad rooms, sniper operations at Array 16 and Tide 05, and a practice range with timed drills."
@@ -15,8 +15,8 @@
     <link rel="icon" href="./brand/favicon.svg" />
     <link rel="apple-touch-icon" href="./brand/favicon.png" />
     <link rel="preload" href="./art/breakwater.webp" as="image" />
-    <script type="module" crossorigin src="./assets/index-7TicZBuS.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BiodIuzs.css">
+    <script type="module" crossorigin src="./assets/index-aLYt0DZ5.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CxsdnG-F.css">
   </head>
   <body data-view="home">
     <div id="cover">
@@ -49,6 +49,9 @@
       <h1><img src="./brand/wordmark.svg" alt="BreachPoint" /></h1>
       <div class="route">
         <div class="plate" aria-hidden="true"></div>
+        <button id="recon" data-action="survey" aria-keyshortcuts="M">
+          <span data-icon="survey"></span><span data-text="SITE RECON|实景勘察"></span><kbd>M</kbd>
+        </button>
         <button class="location" data-action="maps">
           <span data-icon="pin"></span
           ><span class="siteName"><small data-text="SITE|地点"></small><b id="site"></b></span
@@ -73,6 +76,7 @@
         </button>
       </div>
     </main>
+    <section id="survey" hidden></section>
     <section id="armory">
       <div class="weapons" id="weapons"></div>
       <div id="stats"></div>
@@ -82,7 +86,7 @@
     <footer>
       <button data-action="help">
         <span data-icon="keyboard"></span><span data-text="CONTROLS|操作指南"></span></button
-      ><button data-action="lang" id="lang"></button><small>BP &nbsp;/&nbsp; 0.4.7</small>
+      ><button data-action="lang" id="lang"></button><small>BP &nbsp;/&nbsp; 0.4.8</small>
     </footer>
     <section id="hud">
       <canvas id="ui"></canvas>
