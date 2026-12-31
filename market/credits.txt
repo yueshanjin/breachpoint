@@ -1,0 +1,14 @@
+BREACHPOINT / RED WADI / FOOTBALL STALL
+Two supplied Sketchfab models. Meshes joined, simplified and compressed with meshopt.
+Textures resized and converted to WebP. Material gloss adjusted for cloth and leather.
+The white display form was trimmed. The shirt was reshaped to hang from a rail. One boot was mirrored to display a pair.
+
+jersey.glb — Soccer jersey
+Guitomic (https://sketchfab.com/g.bieche)
+https://sketchfab.com/3d-models/soccer-jersey-505135b60524470493ebe08f7a8718b7
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+boot.glb — Scanned Soccer Shoe
+3Digify (https://sketchfab.com/3digify)
+https://sketchfab.com/3d-models/scanned-soccer-shoe-e2a990cabcd44f5fb06ec0a7be8de410
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

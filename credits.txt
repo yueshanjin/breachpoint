@@ -1,4 +1,4 @@
-BREACHPOINT    /    0.8.0
+BREACHPOINT    /    0.8.1
 PeerJS 1.5.5 and its dependencies — see network-licenses.txt.
 Online rooms use PeerJS Cloud for signaling. Players connect to the host via WebRTC.
 Three.js and addons (MIT) — https://threejs.org/ — see three-license.txt
@@ -14,6 +14,8 @@ https://polyhaven.com/a/kloppenheim_06
 Original BP vector mark and lettering, procedural models, locations and effects.
 For selected 3D models, animations and their licenses, see locker/credits.txt.
 For district vehicles, the commuter train and sports props, see districts/credits.txt.
+For field armor and the operator clothing fit, see operators/credits.txt.
+For the Wadi shirt and shoes, see market/credits.txt.
 The title illustration and storm panorama were generated with OpenAI image generation.
 
 Meshoptimizer decoder license is included in locker/credits.txt.

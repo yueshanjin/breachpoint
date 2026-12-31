@@ -1,0 +1,13 @@
+BREACHPOINT / FIELD EQUIPMENT
+
+Military Armor 3D Model
+Exactly (https://sketchfab.com/txyrm70)
+https://sketchfab.com/3d-models/military-armor-3d-model-7cab57de2b844a60a43af4fd8b61a4a4
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+carrier.glb. Geometry simplified and compressed, texture converted to WebP. Fitted and tinted for each team.
+
+Male_Skinny_Base_Mesh
+Raj_Kumar_Jadhav (https://sketchfab.com/mynameisRJ)
+https://sketchfab.com/3d-models/male-skinny-base-mesh-395e9d2456ff41b38ae51d6b44fc6ac6
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+Limb cross-sections sampled and mirrored for the field uniform. Clothing allowance, creases and seams added.
