@@ -1,4 +1,4 @@
-BREACHPOINT    /    0.6.0
+BREACHPOINT    /    0.6.1
 PeerJS 1.5.5 and its dependencies — see network-licenses.txt.
 Online rooms use PeerJS Cloud for signaling. Players connect to the host via WebRTC.
 Three.js and addons (MIT) — https://threejs.org/ — see three-license.txt
