@@ -30,3 +30,13 @@ local.glb — Tangara Sydney Trains T set
 PolyDucky (https://sketchfab.com/salphytheunemployed)
 https://sketchfab.com/3d-models/tangara-sydney-trains-t-set-07d7a69ffb544ec48442ae3448ee6f1f
 CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+supply.glb — Airport Catering Truck
+spot1studios (https://sketchfab.com/spot1studios)
+https://sketchfab.com/3d-models/airport-catering-truck-289f4e2cfa3f4722b0476b1fc37681d8
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+ranger.glb — Range Rover (L405)
+SLB (https://sketchfab.com/SLBofficial)
+https://sketchfab.com/3d-models/range-rover-l405-69710b943776432b9f7b9f75842c15ff
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
