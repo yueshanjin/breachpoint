@@ -1,0 +1,285 @@
+BREACHPOINT   /   FIELD COLLECTION
+
+Models and animation from the supplied Sketchfab collection.
+Adaptations include mesh compression, texture resizing and WebP encoding,
+resampled animation, removal of presentation backdrops, in-game framing and optional colorways.
+Each adapted asset retains the license listed under its title.
+
+SCAR   /   Animated Scar
+JUST (https://sketchfab.com/teenjust500)
+https://sketchfab.com/3d-models/animated-scar-5e64d6245bba4a819b9fef578c34b3fe
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+P9   /   9mm Pistol | First Person Animations
+1Matzh (https://sketchfab.com/1Matzh)
+https://sketchfab.com/3d-models/9mm-pistol-first-person-animations-c26d7f5aa72f4b01a6da4578caa8f07f
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+M16 A2   /   M16 A2 Assault Rifle - Animated
+user77 (https://sketchfab.com/user77)
+https://sketchfab.com/3d-models/m16-a2-assault-rifle-animated-bd4ff595b593447f9a7f1d95f501fb6c
+CC-BY-SA-4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+
+SP-45   /   AnimatedPistol
+JUST (https://sketchfab.com/teenjust500)
+https://sketchfab.com/3d-models/animatedpistol-d52bd01ee951440294a73c40c830a541
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+HK416   /   HK416
+ltlailtlang (https://sketchfab.com/ltlailtlang)
+https://sketchfab.com/3d-models/hk416-fc6aff47a34f409f964e1f9156037929
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+FN SCAR   /   FN SCAR
+Ngkua06 (https://sketchfab.com/nghiakua06)
+https://sketchfab.com/3d-models/fn-scar-6143fe54cf544d59a9dd7576333e940a
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+M16   /   M16
+Observer3D (https://sketchfab.com/3danalyst)
+https://sketchfab.com/3d-models/m16-17c8ff1b23204de4a69f74b6527d6eab
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+M16 A4   /   M16 A4
+Gintoki1234 (https://sketchfab.com/Gintoki1234)
+https://sketchfab.com/3d-models/m16-a4-e6e96d6214c24134999691d22933c5c7
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+M16 R   /   M16 Assault Rifle
+Mateusz Woliński (https://sketchfab.com/jeandiz)
+https://sketchfab.com/3d-models/m16-assault-rifle-339d0f7b21024387853dd926a5d51b50
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+M16 C   /   M16 gun
+hwa021216 (https://sketchfab.com/hwa021216)
+https://sketchfab.com/3d-models/m16-gun-b0b838d9d187481f96bd9b60869220e3
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+HK416 S   /   HK416
+halloweeks (https://sketchfab.com/halloweeks)
+https://sketchfab.com/3d-models/hk416-4bdb0ab5effd4474a5984c68b0a0c762
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+G17 GEN 5   /   G17 Gen 5 Handgun + Olight - NSW Police Force
+8sianDude (https://sketchfab.com/haoliu95)
+https://sketchfab.com/3d-models/g17-gen-5-handgun-olight-nsw-police-force-0200c248eba14385ad2bee8d4dc4e586
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+9MM   /   9mm Pistol
+TORI106 (https://sketchfab.com/TORI106)
+https://sketchfab.com/3d-models/9mm-pistol-43bc09f5aace4346a8a2b6e1580fc03f
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+AUG A3   /   Low-Poly Aug A3m1
+TastyTony (https://sketchfab.com/TastyTony)
+https://sketchfab.com/3d-models/low-poly-aug-a3m1-104ac8fb48124c60b68d59e480775ffb
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+AUG A1   /   Low-Poly Aug A1
+TastyTony (https://sketchfab.com/TastyTony)
+https://sketchfab.com/3d-models/low-poly-aug-a1-eaccd7c21e6e4671abbe5f4ad54337c7
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+EF88   /   Low-Poly EF88 Austeyr
+TastyTony (https://sketchfab.com/TastyTony)
+https://sketchfab.com/3d-models/low-poly-ef88-austeyr-6147f38bf11242dd94c4643eeedd7df9
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+BR18   /   Low-Poly BR18
+TastyTony (https://sketchfab.com/TastyTony)
+https://sketchfab.com/3d-models/low-poly-br18-0b5110b0b4d94930b061e332a6af0c79
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+FN ARKA   /   Low-Poly FN Arka
+TastyTony (https://sketchfab.com/TastyTony)
+https://sketchfab.com/3d-models/low-poly-fn-arka-ce7807632ab7411891015f94ae7da68d
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+FN IWS   /   Low-Poly FN IWS
+TastyTony (https://sketchfab.com/TastyTony)
+https://sketchfab.com/3d-models/low-poly-fn-iws-b0fc7d9d3ce2466f893c534360301bf9
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+RM277   /   Low-Poly GD RM277
+TastyTony (https://sketchfab.com/TastyTony)
+https://sketchfab.com/3d-models/low-poly-gd-rm277-0e5994a3226346a99fdc2b272c51407f
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+HK416 L   /   Low-Poly HK416
+TastyTony (https://sketchfab.com/TastyTony)
+https://sketchfab.com/3d-models/low-poly-hk416-059e968f6f764357880807c62c117ab7
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+QBZ-192   /   Low-Poly QBZ-192
+TastyTony (https://sketchfab.com/TastyTony)
+https://sketchfab.com/3d-models/low-poly-qbz-192-2ade5a1f7f0842fa968e235f780b1e34
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+SAK-21   /   Low-Poly SAK-21
+TastyTony (https://sketchfab.com/TastyTony)
+https://sketchfab.com/3d-models/low-poly-sak-21-a63b9da9df36450e88a777c4e6110380
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+SG 550   /   Low-Poly Sig SG550
+TastyTony (https://sketchfab.com/TastyTony)
+https://sketchfab.com/3d-models/low-poly-sig-sg550-4e6c3c523f4b4413bd0a43e567fb9f7c
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+SG 552   /   Low-Poly Sig SG552 Commando
+TastyTony (https://sketchfab.com/TastyTony)
+https://sketchfab.com/3d-models/low-poly-sig-sg552-commando-d00c7ec69b3a4fde98c6212b2840ebc4
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+STG-940   /   Low-Poly StG-940
+TastyTony (https://sketchfab.com/TastyTony)
+https://sketchfab.com/3d-models/low-poly-stg-940-8a4382f34bc746eeb5914a9e09d18ae1
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+SCAR-H   /   Low-Poly FN SCAR H
+TastyTony (https://sketchfab.com/TastyTony)
+https://sketchfab.com/3d-models/low-poly-fn-scar-h-c52bc2a8ddaa47caa34e94d69ff72d96
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+PLATE   /   Military Armor 3D Model
+Exactly (https://sketchfab.com/txyrm70)
+https://sketchfab.com/3d-models/military-armor-3d-model-7cab57de2b844a60a43af4fd8b61a4a4
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+TACTICAL   /   Tactical Combat Gloves 3D Model
+Exactly (https://sketchfab.com/txyrm70)
+https://sketchfab.com/3d-models/tactical-combat-gloves-3d-model-fda69c63c472449f8ded80a9e6d91562
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+HALF GLOVE   /   First-Person Arm & Hand - Fingerless Gloves
+Exactly (https://sketchfab.com/txyrm70)
+https://sketchfab.com/3d-models/first-person-arm-hand-fingerless-gloves-1db487dc4cda4c2e93e79e7989eb587d
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+HK416 X   /   HK416 Full ReWorked
+MojoLeeDa (https://sketchfab.com/moco80)
+https://sketchfab.com/3d-models/hk416-full-reworked-669a9ee17dc44580b53425a08c2f83d0
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+AKM   /   AKM reload animation
+Vlasov Daniil (https://sketchfab.com/dan741vlasov)
+https://sketchfab.com/3d-models/akm-reload-animation-5e5b027e946c45658eea4342876645f8
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+P43   /   Pistol 43 Tactical | FPS Animations
+Vlasov Daniil (https://sketchfab.com/dan741vlasov)
+https://sketchfab.com/3d-models/pistol-43-tactical-fps-animations-1a4c9d15818a4522aedbeb70919a17da
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+CARBINE   /   fps animated carbine
+DJMaesen (https://sketchfab.com/bumstrum)
+https://sketchfab.com/3d-models/fps-animated-carbine-62977bb4c53047a185b9f3a0cdf56b87
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+STRIKE   /   knife Animated
+DJMaesen (https://sketchfab.com/bumstrum)
+https://sketchfab.com/3d-models/knife-animated-f3140db917cc43389c14b5b2536c1dc8
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+K-COLT   /   Kalashnicolt_AK and M16 Hybrid Customized
+nghiakua06 (https://sketchfab.com/nghiakua06)
+https://sketchfab.com/3d-models/kalashnicolt-ak-and-m16-hybrid-customized-2be37477f72f4633ba34f67a1d0a82d6
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+1911   /   Pistol with Engravings
+Mateusz Woliński (https://sketchfab.com/jeandiz)
+https://sketchfab.com/3d-models/pistol-with-engravings-bccd75a0016d49448243135a56facb96
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+AMB-17   /   Low-Poly AMB-17
+TastyTony (https://sketchfab.com/TastyTony)
+https://sketchfab.com/3d-models/low-poly-amb-17-b1d11086a1bb47e78c8bb3af3d9fe818
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+M82A1   /   Low-Poly Barrett M82A1
+TastyTony (https://sketchfab.com/TastyTony)
+https://sketchfab.com/3d-models/low-poly-barrett-m82a1-9c7027e5a64e40e9ae927adb0872b6d8
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+M98B   /   Low-Poly Barrett M98B
+TastyTony (https://sketchfab.com/TastyTony)
+https://sketchfab.com/3d-models/low-poly-barrett-m98b-bef95e90408b41e4a48725543f4323ed
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+M200   /   Low-Poly Cheytac M200
+TastyTony (https://sketchfab.com/TastyTony)
+https://sketchfab.com/3d-models/low-poly-cheytac-m200-5c9c318d77cc41a38323006b7aa07b1b
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+C7A2   /   Low-Poly Colt C7A2
+TastyTony (https://sketchfab.com/TastyTony)
+https://sketchfab.com/3d-models/low-poly-colt-c7a2-1187e4f3b331467eb15b65930ae3d11c
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+CZ 805   /   Low-Poly CZ 805 Bren
+TastyTony (https://sketchfab.com/TastyTony)
+https://sketchfab.com/3d-models/low-poly-cz-805-bren-ffc93e9963ab4566b8908f57209f98a1
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+MDR   /   Low-Poly DT MDR
+TastyTony (https://sketchfab.com/TastyTony)
+https://sketchfab.com/3d-models/low-poly-dt-mdr-b728eaa75fc54c628bd6cddece786a1e
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+HERA H6   /   Low-Poly Hera H6
+TastyTony (https://sketchfab.com/TastyTony)
+https://sketchfab.com/3d-models/low-poly-hera-h6-b1e761fac6aa4f8fae75406649461955
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+XM8   /   Low-Poly HK XM8
+TastyTony (https://sketchfab.com/TastyTony)
+https://sketchfab.com/3d-models/low-poly-hk-xm8-67812c3deefc4d0991a721f7ec7d8a7d
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+QBZ-95   /   Low-Poly QBZ-95
+TastyTony (https://sketchfab.com/TastyTony)
+https://sketchfab.com/3d-models/low-poly-qbz-95-ae28b8e93d794dd19ae1ac622ec6b2f8
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+MCX   /   Low-Poly Sig MCX
+TastyTony (https://sketchfab.com/TastyTony)
+https://sketchfab.com/3d-models/low-poly-sig-mcx-9a6f000c43644afe900669b6e7202378
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+SKS   /   Low-Poly SKS Sage
+TastyTony (https://sketchfab.com/TastyTony)
+https://sketchfab.com/3d-models/low-poly-sks-sage-650792dfe4f14c4fa560faa221c46c9a
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+SR-25   /   Low-Poly SR-25
+TastyTony (https://sketchfab.com/TastyTony)
+https://sketchfab.com/3d-models/low-poly-sr-25-81976c51d61543a288cf135fd7485951
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+ACR   /   Low-Poly Steyr ACR
+TastyTony (https://sketchfab.com/TastyTony)
+https://sketchfab.com/3d-models/low-poly-steyr-acr-2988ed77bf104a8e8b708e615b966846
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+
+Meshoptimizer decoder
+MIT License
+
+Copyright (c) 2016-2026 Arseny Kapoulkine
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
