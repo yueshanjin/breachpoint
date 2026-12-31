@@ -11,3 +11,9 @@ Raj_Kumar_Jadhav (https://sketchfab.com/mynameisRJ)
 https://sketchfab.com/3d-models/male-skinny-base-mesh-395e9d2456ff41b38ae51d6b44fc6ac6
 CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
 Limb cross-sections sampled and mirrored for the field uniform. Clothing allowance, creases and seams added.
+
+Soldier Full Tactical Gear
+DanlyVostok (https://sketchfab.com/1799danly)
+https://sketchfab.com/3d-models/soldier-full-tactical-gear-850593a8c7114c188395ba1849a66eb9
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+trooper.glb. Reduced mesh, PBR atlases, sleeve IDs, replacement insignia, hand pose and refitted weights for the in-game IK rig.

@@ -2,7 +2,8 @@ BREACHPOINT   /   FIELD COLLECTION
 
 Models and animation from the supplied Sketchfab collection.
 Adaptations include mesh compression, texture resizing and WebP encoding,
-resampled animation, removal of presentation backdrops, in-game framing and optional colorways.
+resampled animation, skeleton pruning, removal of presentation backdrops, in-game framing and optional colorways.
+Rigid variants include corrected proportions, vertex-colour batching and separated moving parts.
 Each adapted asset retains the license listed under its title.
 
 SCAR   /   Animated Scar
@@ -258,6 +259,71 @@ CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
 ACR   /   Low-Poly Steyr ACR
 TastyTony (https://sketchfab.com/TastyTony)
 https://sketchfab.com/3d-models/low-poly-steyr-acr-2988ed77bf104a8e8b708e615b966846
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+BULLDOG   /   Low-Poly Bulldog
+TastyTony (https://sketchfab.com/TastyTony)
+https://sketchfab.com/3d-models/low-poly-bulldog-7c39770478ec41259203a8591f5b39bb
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+RS9   /   Low-Poly Haenel RS9
+TastyTony (https://sketchfab.com/TastyTony)
+https://sketchfab.com/3d-models/low-poly-haenel-rs9-fec05d9d9ab440779e1b4be1fae2f2d9
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+FAMAS F1   /   Low-Poly Famas F1
+TastyTony (https://sketchfab.com/TastyTony)
+https://sketchfab.com/3d-models/low-poly-famas-f1-bbd20712667e49088f5c9960b97c3d83
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+TAR-21   /   Low-Poly Tavor Tar-21
+TastyTony (https://sketchfab.com/TastyTony)
+https://sketchfab.com/3d-models/low-poly-tavor-tar-21-42ce28f1f3594cc58c80ae276e337eb5
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+PARATUS   /   Low-Poly DRD Tactical Paratus
+TastyTony (https://sketchfab.com/TastyTony)
+https://sketchfab.com/3d-models/low-poly-drd-tactical-paratus-15a1fef8b4744c4387b63eddac1b1a80
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+GROZA 1   /   Low-Poly OTs-14 Groza 1
+TastyTony (https://sketchfab.com/TastyTony)
+https://sketchfab.com/3d-models/low-poly-ots-14-groza-1-c739f3eae18d4659a1efefb1e21199ab
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+GROZA 4   /   Low-Poly OTs-14 Groza 4
+TastyTony (https://sketchfab.com/TastyTony)
+https://sketchfab.com/3d-models/low-poly-ots-14-groza-4-5cf9128429b541b487e910f71539d64f
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+KAC PDW   /   Low-Poly Knights Armament Company PDW
+TastyTony (https://sketchfab.com/TastyTony)
+https://sketchfab.com/3d-models/low-poly-knights-armament-company-pdw-35067fc405144b86997c25a4d02f088f
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+MK47   /   Low-Poly Mk47 Mutant
+TastyTony (https://sketchfab.com/TastyTony)
+https://sketchfab.com/3d-models/low-poly-mk47-mutant-1964698639bd44d29b2c84b93b7b7bc2
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+MSBS B   /   Low-Poly MSBS-5.56B
+TastyTony (https://sketchfab.com/TastyTony)
+https://sketchfab.com/3d-models/low-poly-msbs-556b-e0faa14ae64e47c685bfc4aa4c459099
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+SR1   /   Low-Poly Kalashnikov SR1
+TastyTony (https://sketchfab.com/TastyTony)
+https://sketchfab.com/3d-models/low-poly-kalashnikov-sr1-eb89e4690f4e4eb39ae2f99aeb2e3184
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+M17   /   Zastava M17
+TastyTony (https://sketchfab.com/TastyTony)
+https://sketchfab.com/3d-models/zastava-m17-3517e09b54ff4769b9f03b4fedb85e7a
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+SCORPION   /   Scorpion | First Person Animations (2026 Remake)
+1Matzh (https://sketchfab.com/1Matzh)
+https://sketchfab.com/3d-models/scorpion-first-person-animations-2026-remake-f2bdfac775344004ad38d0318f0664a4
 CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 
