@@ -15,8 +15,8 @@
     <link rel="icon" href="./brand/favicon.svg" />
     <link rel="apple-touch-icon" href="./brand/favicon.png" />
     <link rel="preload" href="./art/breakwater.webp" as="image" />
-    <script type="module" crossorigin src="./assets/index-yPcAchsw.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CuE6z11R.css">
+    <script type="module" crossorigin src="./assets/index-h6_aFjJe.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DrA4WTJp.css">
   </head>
   <body data-view="home">
     <div id="cover">
@@ -81,14 +81,34 @@
     <section id="armory">
       <div class="weapons" id="weapons"></div>
       <div id="stats"></div>
-      <small class="drag" data-text="↔  DRAG TO ROTATE|↔  拖动查看模型"></small>
+      <div id="rackBar">
+        <input hidden id="rackFile" type="file" accept=".glb" />
+        <button id="rackLoad" data-text="PREVIEW GLB|预览 GLB"></button>
+        <button id="rackLess" aria-label="Zoom out / 缩小">−</button>
+        <button id="rackReset" title="Reset view / 复位">100%</button>
+        <button id="rackMore" aria-label="Zoom in / 放大">+</button>
+      </div>
+      <section id="rackPanel" hidden>
+        <div class="rackHeader">
+          <span id="rackSource" data-text="LOCAL PREVIEW|本地预览"></span>
+          <strong id="rackName" dir="auto"></strong>
+          <button id="rackExit" data-text="CLOSE ×|关闭 ×"></button>
+        </div>
+        <div id="rackClips" hidden>
+          <select id="rackTake" aria-label="Animation / 动作"></select>
+          <button id="rackPlay"></button>
+          <input id="rackTime" aria-label="Animation time / 动作时间" type="range" min="0" step="any" />
+          <output id="rackClock"></output>
+        </div>
+      </section>
+      <small class="drag" data-text="DRAG TO ROTATE · SCROLL TO ZOOM · SHIFT + DRAG TO PAN|拖动旋转 · 滚轮缩放 · 放大后按住 SHIFT 拖动平移"></small>
     </section>
     <section id="files"></section>
     <section id="records" class="pane"></section>
     <footer>
       <button data-action="help">
         <span data-icon="keyboard"></span><span data-text="CONTROLS|操作指南"></span></button
-      ><button data-action="lang" id="lang"></button><small>BP &nbsp;/&nbsp; 0.5.7</small>
+      ><button data-action="lang" id="lang"></button><small>BP &nbsp;/&nbsp; 0.5.8</small>
     </footer>
     <section id="hud">
       <canvas id="ui"></canvas>
