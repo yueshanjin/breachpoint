@@ -1,0 +1,32 @@
+BREACHPOINT / DISTRICTS
+Supplied Sketchfab models. Geometry joined and simplified, textures resized and converted to WebP, meshopt compression, in-game placement.
+
+export.glb — nio ep9
+amogusstrikesback2 (https://sketchfab.com/amogusstrikesback2)
+https://sketchfab.com/3d-models/nio-ep9-e5ccbd8ecdda4eaf834c464ce3fc9095
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+summit.glb — 2022 Hongqi LS7 Guoyao
+007 (https://sketchfab.com/tangwang920)
+https://sketchfab.com/3d-models/2022-hongqi-ls7-guoyao-36932731d5c544ed98394984945bdaee
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+diesel.glb — Fuel Truck
+simonthedigger (https://sketchfab.com/abdullahjavedyo90)
+https://sketchfab.com/3d-models/fuel-truck-443da3cd0f4547c980e52168bfbe7b76
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+camp.glb — Rugby Ball
+3dhdscan (https://sketchfab.com/3dhdscan)
+https://sketchfab.com/3d-models/rugby-ball-196caf120c9a49159ad1b877c8d595cd
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+souk.glb — FIFA Club World Cup Ball Final 2025
+About PES (https://sketchfab.com/budioi9090)
+https://sketchfab.com/3d-models/fifa-club-world-cup-ball-final-2025-6c024fba7f724814a62f4688517a8798
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+local.glb — Tangara Sydney Trains T set
+PolyDucky (https://sketchfab.com/salphytheunemployed)
+https://sketchfab.com/3d-models/tangara-sydney-trains-t-set-07d7a69ffb544ec48442ae3448ee6f1f
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
