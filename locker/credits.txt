@@ -4,6 +4,7 @@ Models and animation from the supplied Sketchfab collection.
 Adaptations include mesh compression, texture resizing and WebP encoding,
 resampled animation, skeleton pruning, removal of presentation backdrops, in-game framing and optional colorways.
 Rigid variants include corrected proportions, vertex-colour batching and separated moving parts.
+The loadout selector shows profile renders of the same models with simplified lighting and hidden arms.
 Each adapted asset retains the license listed under its title.
 
 SCAR   /   Animated Scar
